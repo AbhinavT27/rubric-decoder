@@ -5,6 +5,10 @@ Usage:
   python3 scripts/rubric.py --rubric rubric.txt [--prompt prompt.txt]     # writes .rubric/decoded.json, prints a digest
   python3 scripts/rubric.py --demo
 
+Every run also writes checklist.md next to decoded.json (.rubric/checklist.md by default): a printable
+Markdown checklist with "- [ ]" boxes, the hard requirements first, then one group per rubric criterion
+(in the rubric's own order) with its points and what full credit needs.
+
 Rubric formats it reads:
   * a table (pipes, tabs or 2+ spaces) with a criteria column, level columns and a points column,
     or points in the level headers like "Exemplary (20)"
@@ -361,6 +365,43 @@ def digest(d):
     return "\n".join(L)
 
 
+def _md(s):
+    """One line of plain text, safe inside a Markdown list item or heading."""
+    s = " ".join(str(s).split())
+    return re.sub(r"([\\`*_\[\]<>|])", r"\\\1", s)
+
+
+def checklist_md(d, title="Rubric checklist"):
+    """Printable point-by-point checklist built only from the decoded JSON."""
+    pts = lambda x: "points not found" if x is None else f"{x:g} pts"
+    L = [f"# {_md(title)}", "",
+         f"{len(d['criteria'])} criteria, {d['total']:g} points. Tick each box before you submit.", ""]
+    if d.get("requirements"):
+        L += ["## Hard requirements (from the prompt)", ""]
+        L += [f"- [ ] **{_md(r['kind'].capitalize())}:** {_md(r['value'])}" for r in d["requirements"]]
+        L.append("")
+    for i, c in enumerate(d["criteria"], 1):
+        share = f", {c['percent']:g}% of the grade" if c.get("percent") is not None else ""
+        L.append(f"## {i}. {_md(c['name'])} ({pts(c['points'])}{share})")
+        L.append("")
+        levels = [(k, v) for k, v in c["levels"].items() if v]
+        if levels:
+            L.append(f"Full credit ({_md(levels[0][0])}): {_md(levels[0][1])}")
+            L.append("")
+        needs = c.get("full_credit_needs") or []
+        if needs:
+            L += [f"- [ ] {_md(n[0].upper() + n[1:])}" for n in needs]
+        else:
+            L.append(f"- [ ] Meets the top level for {_md(c['name'])}")
+        if c.get("top_vs_next") and len(levels) >= 2:
+            L.append(f"- [ ] Has what the next level ({_md(levels[1][0])}) lacks: {_md(', '.join(c['top_vs_next']))}")
+        L.append("")
+    if d.get("points_missing_for"):
+        L += ["## Ask your teacher", "", "- [ ] No points listed for: " + _md(", ".join(d["points_missing_for"])), ""]
+    L.append("Made with Rubric Decoder from your rubric's own words. Your teacher's rubric is the final word.")
+    return "\n".join(L) + "\n"
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--rubric")
@@ -380,8 +421,11 @@ def main(argv=None):
         print(f"error: {e}", file=sys.stderr); return 2
     out = Path(a.out); out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(d, indent=1, ensure_ascii=False), encoding="utf-8")
+    check = out.parent / "checklist.md"
+    check.write_text(checklist_md(d), encoding="utf-8")
     print(digest(d))
     print(f"Saved {out}")
+    print(f"Export: {check} (printable point-by-point checklist)")
     return 0
 
 

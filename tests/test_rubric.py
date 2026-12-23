@@ -1,6 +1,8 @@
 import json
+import re
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -147,7 +149,8 @@ class TestStory(unittest.TestCase):
 
 
 class TestCLI(unittest.TestCase):
-    def test_demo_runs(self, tmp=Path("/tmp/rubric-test-demo.json")):
+    def test_demo_runs(self):
+        tmp = Path(tempfile.mkdtemp()) / "decoded.json"
         r = subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "rubric.py"), "--demo", "--out", str(tmp)], capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertIn("100 points", r.stdout)
@@ -221,6 +224,61 @@ class TestChecker(unittest.TestCase):
     def test_top_level_must_say_what_changes(self):
         bad = GOOD.replace("be concise, not just clear.", "do well here.")
         self.assertTrue(any("doesn't say what the top level adds" in p for p in check_decode.check(bad, self.d)))
+
+
+class TestChecklistExport(unittest.TestCase):
+    def run_demo(self):
+        d = tempfile.mkdtemp()
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "rubric.py"), "--demo"],
+                           capture_output=True, text=True, cwd=d)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        return r, Path(d) / ".rubric"
+
+    def test_demo_writes_checklist_and_says_so_last(self):
+        r, out = self.run_demo()
+        self.assertTrue((out / "checklist.md").exists())
+        self.assertTrue((out / "decoded.json").exists())
+        self.assertTrue(r.stdout.strip().splitlines()[-1].startswith("Export: .rubric/checklist.md"))
+
+    def test_one_group_per_criterion_with_points_from_json(self):
+        _, out = self.run_demo()
+        md = (out / "checklist.md").read_text()
+        d = json.loads((out / "decoded.json").read_text())
+        heads = re.findall(r"^## \d+\. (.+) \((\d+(?:\.\d+)?) pts, ([\d.]+)% of the grade\)$", md, re.M)
+        self.assertEqual([(h[0].replace("\\", ""), float(h[1])) for h in heads],
+                         [(c["name"], c["points"]) for c in d["criteria"]])
+        self.assertEqual(sum(float(h[1]) for h in heads), d["total"])
+        for c in d["criteria"]:
+            block = md.split(f"{c['name']} (")[1].split("\n## ")[0]
+            self.assertGreaterEqual(block.count("- [ ] "), max(1, len(c["full_credit_needs"])))
+            top = next(v for v in c["levels"].values() if v)
+            self.assertIn(" ".join(top.split()), block.replace("\\", ""))
+
+    def test_every_requirement_gets_a_box(self):
+        _, out = self.run_demo()
+        md = (out / "checklist.md").read_text()
+        d = json.loads((out / "decoded.json").read_text())
+        req = md.split("## Hard requirements")[1].split("\n## ")[0]
+        self.assertEqual(req.count("- [ ] "), len(d["requirements"]))
+        self.assertTrue(all(l.startswith("- [ ] ") for l in req.splitlines() if l.startswith("-")))
+
+    def test_missing_points_and_markdown_in_text(self):
+        d = rubric.decode("Thesis (20 pts): clear | *bold* <script>alert(1)</script>\nVoice: lively\nStyle (5 pts): tidy")
+        md = rubric.checklist_md(d)
+        self.assertNotIn("<script>", md)
+        self.assertIn("- [ ] ", md)
+
+    def test_no_prompt_has_no_requirements_section(self):
+        d = load("essay", prompt=False)
+        md = rubric.checklist_md(d)
+        self.assertNotIn("Hard requirements", md)
+        self.assertEqual(md.count("\n## "), len(d["criteria"]))
+
+    def test_checker_accepts_the_saved_line(self):
+        for r in sorted((ROOT / "tests" / "runs").glob("*.md")):
+            d = json.loads((r.with_suffix(".rubric") / "decoded.json").read_text())
+            txt = r.read_text().rstrip() + "\n\n📎 Saved: .rubric/checklist.md (printable checklist, one box per rubric point)\n"
+            self.assertEqual(check_decode.check(txt, d, asked_to_write=(r.stem == "writeit")), [], r.name)
 
 
 class TestRecordedRuns(unittest.TestCase):

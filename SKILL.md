@@ -23,11 +23,11 @@ All paths are relative to this skill's folder. If you run from somewhere else, u
 python3 scripts/rubric.py --rubric .rubric/rubric.txt --prompt .rubric/prompt.txt
 ```
 
-It reads the rubric (a table, or lines like `Thesis (20 pts): ...`), adds up the points, ranks the criteria, and for each criterion finds **the words in the top level that the next level doesn't have**. That difference is what the extra points are for. From the prompt it pulls the hard requirements (length, sources, citation style, formatting, required parts, time limits, file type, due date, rules). Then it cross-checks the two and drafts an outline plan with word or minute budgets. Everything lands in `.rubric/decoded.json`.
+It reads the rubric (a table, or lines like `Thesis (20 pts): ...`), adds up the points, ranks the criteria, and for each criterion finds **the words in the top level that the next level doesn't have**. That difference is what the extra points are for. From the prompt it pulls the hard requirements (length, sources, citation style, formatting, required parts, time limits, file type, due date, rules). Then it cross-checks the two and drafts an outline plan with word or minute budgets. Everything lands in `.rubric/decoded.json`, and it also writes `.rubric/checklist.md`: a printable checklist with `- [ ]` boxes, the hard requirements first, then one group per criterion with its points and what full credit needs. Its last line says `Export: <path>`.
 
 **Use its numbers. Don't add up points or budgets in your head.** If it says it couldn't find points for a criterion, say so under ❓ rather than guessing.
 
-**No shell available?** Do the same steps carefully by hand, add the points twice, and say "Points added by hand" at the top.
+**No shell available?** Do the same steps carefully by hand, add the points twice, and say "Points added by hand" at the top. The printable checklist file needs the script, so say "No checklist file this time (it needs the script)."
 
 ## 3. Output format
 
@@ -57,6 +57,8 @@ A checklist with `- [ ]` boxes, 25 at most: every hard requirement from the prom
 
 #### ❓ Ask your teacher
 Only real ambiguities: a criterion with no points, a requirement the rubric and prompt disagree on, a vague box ("demonstrates insight"). Phrase each as the question to send. If there's nothing, leave this section out.
+
+End the reply with one line: "📎 Saved: .rubric/checklist.md (printable checklist, one box per rubric point, to tick off before you submit)", using the path from the script's `Export:` line.
 
 If a shell is available, check the reply before showing it:
 

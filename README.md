@@ -55,6 +55,7 @@ here's my lab report assignment and rubric, I have no idea where to start
 - **🧱 Outline:** sections in order, each tagged with the criteria it earns points for, with a word budget (essays, stories, reports) or a minute budget (presentations). Placeholders only, like `[your claim]`.
 - **✅ Before you submit:** every hard requirement (length, sources, citation style, format, file type, due date) and one box per criterion.
 - **❓ Ask your teacher:** the real ambiguities, written as the question to send.
+- **📎 A checklist to print:** `.rubric/checklist.md`, one `- [ ]` box per thing the top level asks for, grouped by criterion with its points, plus every hard requirement from the prompt.
 
 ## Examples
 
