@@ -1,0 +1,269 @@
+{
+ "criteria": [
+  {
+   "name": "Plot & Conflict",
+   "points": 25.0,
+   "levels": {
+    "A": "A clear central conflict that builds to a turning point and a resolution that follows from the character's choice.",
+    "B": "Clear conflict; resolution feels rushed or convenient.",
+    "C": "Conflict is unclear or never resolved."
+   },
+   "percent": 25.0,
+   "top_vs_next": [
+    "central",
+    "builds",
+    "turning point",
+    "follows",
+    "character's choice"
+   ],
+   "full_credit_needs": [
+    "A clear central conflict that builds to a turning point",
+    "a resolution that follows from the character's choice"
+   ],
+   "keywords": [
+    "builds",
+    "central",
+    "character's",
+    "choice",
+    "clear",
+    "conflict",
+    "follows",
+    "plot",
+    "point",
+    "resolution",
+    "turning"
+   ]
+  },
+  {
+   "name": "Character",
+   "points": 25.0,
+   "levels": {
+    "A": "Main character wants something specific and changes by the end; shown through actions and dialogue.",
+    "B": "Main character is clear but changes little.",
+    "C": "Characters are flat or confusing."
+   },
+   "percent": 25.0,
+   "top_vs_next": [
+    "wants something specific",
+    "end shown through actions",
+    "dialogue"
+   ],
+   "full_credit_needs": [
+    "Main character wants something specific",
+    "changes by the end",
+    "shown through actions",
+    "dialogue"
+   ],
+   "keywords": [
+    "actions",
+    "changes",
+    "character",
+    "dialogue",
+    "main",
+    "shown",
+    "something",
+    "specific",
+    "through",
+    "wants"
+   ]
+  },
+  {
+   "name": "Show, Don't Tell",
+   "points": 20.0,
+   "levels": {
+    "A": "Uses sensory details and dialogue to reveal emotion instead of naming it.",
+    "B": "Some sensory detail; emotions often named directly.",
+    "C": "Mostly tells."
+   },
+   "percent": 20.0,
+   "top_vs_next": [
+    "details",
+    "dialogue",
+    "reveal emotion instead",
+    "naming"
+   ],
+   "full_credit_needs": [
+    "Uses sensory details",
+    "dialogue to reveal emotion instead of naming it"
+   ],
+   "keywords": [
+    "details",
+    "dialogue",
+    "don't",
+    "emotion",
+    "instead",
+    "naming",
+    "reveal",
+    "sensory",
+    "show",
+    "tell"
+   ]
+  },
+  {
+   "name": "Dialogue Format",
+   "points": 10.0,
+   "levels": {
+    "A": "Correct punctuation and a new paragraph for each speaker.",
+    "B": "A few formatting errors.",
+    "C": "Many formatting errors."
+   },
+   "percent": 10.0,
+   "top_vs_next": [
+    "correct punctuation",
+    "new paragraph",
+    "speaker"
+   ],
+   "full_credit_needs": [
+    "Correct punctuation",
+    "a new paragraph for each speaker"
+   ],
+   "keywords": [
+    "correct",
+    "dialogue",
+    "format",
+    "paragraph",
+    "punctuation",
+    "speaker"
+   ]
+  },
+  {
+   "name": "Conventions",
+   "points": 10.0,
+   "levels": {
+    "A": "Virtually no spelling or grammar errors.",
+    "B": "Some errors that don't confuse the reader.",
+    "C": "Errors confuse the reader."
+   },
+   "percent": 10.0,
+   "top_vs_next": [
+    "virtually",
+    "spelling",
+    "grammar"
+   ],
+   "full_credit_needs": [
+    "Virtually no spelling or grammar errors"
+   ],
+   "keywords": [
+    "conventions",
+    "errors",
+    "grammar",
+    "spelling",
+    "virtually"
+   ]
+  },
+  {
+   "name": "Revision Notes",
+   "points": 10.0,
+   "levels": {
+    "A": "Attaches peer review sheet and lists three specific changes made.",
+    "B": "Attaches peer review sheet with general changes.",
+    "C": "No peer review sheet."
+   },
+   "percent": 10.0,
+   "top_vs_next": [
+    "lists three specific",
+    "made"
+   ],
+   "full_credit_needs": [
+    "Attaches peer review sheet",
+    "lists three specific changes made"
+   ],
+   "keywords": [
+    "attaches",
+    "changes",
+    "lists",
+    "made",
+    "notes",
+    "peer",
+    "review",
+    "revision",
+    "sheet",
+    "specific",
+    "three"
+   ]
+  }
+ ],
+ "total": 100.0,
+ "points_missing_for": [],
+ "equal_weights": false,
+ "priority_order": [
+  "Plot & Conflict",
+  "Character",
+  "Show, Don't Tell",
+  "Dialogue Format",
+  "Conventions",
+  "Revision Notes"
+ ],
+ "top_two_share": 50.0,
+ "requirements": [
+  {
+   "kind": "word count",
+   "value": "1,000-2,000 words",
+   "text": "1,000-2,000 words"
+  },
+  {
+   "kind": "required part",
+   "value": "peer review",
+   "text": "Attach your peer review sheet"
+  },
+  {
+   "kind": "due",
+   "value": "Monday",
+   "text": "Due Monday."
+  }
+ ],
+ "in_prompt_not_rubric": [
+  {
+   "kind": "word count",
+   "value": "1,000-2,000 words",
+   "text": "1,000-2,000 words"
+  }
+ ],
+ "graded_not_in_prompt": [],
+ "prompt_too_short_to_compare": true,
+ "outline": {
+  "mode": "story",
+  "sections": [
+   {
+    "section": "Opening: who wants what, and where",
+    "criteria": [
+     "Character"
+    ],
+    "share": 0.15,
+    "words": 220
+   },
+   {
+    "section": "Rising conflict",
+    "criteria": [
+     "Plot & Conflict"
+    ],
+    "share": 0.45,
+    "words": 680
+   },
+   {
+    "section": "Turning point: the character's choice",
+    "criteria": [
+     "Plot & Conflict",
+     "Character"
+    ],
+    "share": 0.25,
+    "words": 380
+   },
+   {
+    "section": "Resolution that follows from the choice",
+    "criteria": [
+     "Plot & Conflict"
+    ],
+    "share": 0.15,
+    "words": 220
+   }
+  ],
+  "everywhere": [
+   "Show, Don't Tell",
+   "Dialogue Format",
+   "Conventions",
+   "Revision Notes"
+  ],
+  "word_target": 1500
+ }
+}

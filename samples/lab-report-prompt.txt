@@ -1,0 +1,6 @@
+CHEM 1A Lab 4: Determining the Concentration of an Unknown Acid by Titration
+
+Write a formal lab report on the titration you performed in section this week. Your report must include a title page, abstract (150 words max), introduction, methods, results with at least one graph of your titration curve, discussion, and a reference list.
+Cite at least two sources in APA 7 style. Your lab manual counts as one.
+Submit one PDF per lab group on Gradescope by the start of next week's lab.
+Do not copy the procedure word for word from the lab manual.

@@ -1,0 +1,7 @@
+Criteria | Exemplary | Proficient | Developing | Beginning | Pts
+Thesis & Position | Clear, arguable, specific thesis in the introduction that takes a nuanced position and previews the reasoning. | Clear, arguable thesis that takes a position. | Thesis is present but vague or not arguable. | No identifiable thesis. | 20
+Evidence & Sources | Integrates three or more credible scholarly sources; evidence is analyzed and explicitly connected to claims. | Uses three scholarly sources; evidence mostly supports claims but analysis is thin. | Fewer than three scholarly sources or evidence is summarized without analysis. | Little or no evidence. | 30
+Counterargument | Fairly represents a strong opposing view and refutes it with evidence. | Acknowledges an opposing view and responds to it. | Mentions an opposing view without responding. | No counterargument. | 15
+Organization | Logical structure with topic sentences and transitions; each paragraph advances the argument. | Mostly logical structure; some paragraphs lack clear topic sentences. | Organization is hard to follow. | No clear organization. | 15
+Style & Mechanics | Precise, varied sentences; virtually error-free. | Clear writing with minor errors. | Frequent errors interfere with meaning. | Errors make the essay hard to read. | 10
+MLA Format | Correct MLA 9 in-text citations and Works Cited; correct page format. | Minor MLA errors. | Many MLA errors or missing Works Cited. | No citations. | 10

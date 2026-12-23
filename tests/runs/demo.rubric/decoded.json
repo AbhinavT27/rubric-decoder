@@ -1,0 +1,320 @@
+{
+ "criteria": [
+  {
+   "name": "Thesis & Position",
+   "points": 20.0,
+   "levels": {
+    "Exemplary": "Clear, arguable, specific thesis in the introduction that takes a nuanced position and previews the reasoning.",
+    "Proficient": "Clear, arguable thesis that takes a position.",
+    "Developing": "Thesis is present but vague or not arguable.",
+    "Beginning": "No identifiable thesis."
+   },
+   "percent": 20.0,
+   "top_vs_next": [
+    "specific",
+    "introduction",
+    "nuanced",
+    "previews",
+    "reasoning"
+   ],
+   "full_credit_needs": [
+    "Clear",
+    "arguable",
+    "specific thesis in the introduction that takes a nuanced position",
+    "previews the reasoning"
+   ],
+   "keywords": [
+    "arguable",
+    "clear",
+    "introduction",
+    "nuanced",
+    "position",
+    "previews",
+    "reasoning",
+    "specific",
+    "takes",
+    "thesis"
+   ]
+  },
+  {
+   "name": "Evidence & Sources",
+   "points": 30.0,
+   "levels": {
+    "Exemplary": "Integrates three or more credible scholarly sources; evidence is analyzed and explicitly connected to claims.",
+    "Proficient": "Uses three scholarly sources; evidence mostly supports claims but analysis is thin.",
+    "Developing": "Fewer than three scholarly sources or evidence is summarized without analysis.",
+    "Beginning": "Little or no evidence."
+   },
+   "percent": 30.0,
+   "top_vs_next": [
+    "integrates",
+    "credible",
+    "analyzed",
+    "explicitly connected"
+   ],
+   "full_credit_needs": [
+    "Integrates three or more credible scholarly sources",
+    "evidence is analyzed",
+    "explicitly connected to claims"
+   ],
+   "keywords": [
+    "analyzed",
+    "claims",
+    "connected",
+    "credible",
+    "evidence",
+    "explicitly",
+    "integrates",
+    "scholarly",
+    "sources",
+    "three"
+   ]
+  },
+  {
+   "name": "Counterargument",
+   "points": 15.0,
+   "levels": {
+    "Exemplary": "Fairly represents a strong opposing view and refutes it with evidence.",
+    "Proficient": "Acknowledges an opposing view and responds to it.",
+    "Developing": "Mentions an opposing view without responding.",
+    "Beginning": "No counterargument."
+   },
+   "percent": 15.0,
+   "top_vs_next": [
+    "fairly represents strong",
+    "refutes",
+    "evidence"
+   ],
+   "full_credit_needs": [
+    "Fairly represents a strong opposing view",
+    "refutes it with evidence"
+   ],
+   "keywords": [
+    "counterargument",
+    "evidence",
+    "fairly",
+    "opposing",
+    "refutes",
+    "represents",
+    "strong",
+    "view"
+   ]
+  },
+  {
+   "name": "Organization",
+   "points": 15.0,
+   "levels": {
+    "Exemplary": "Logical structure with topic sentences and transitions; each paragraph advances the argument.",
+    "Proficient": "Mostly logical structure; some paragraphs lack clear topic sentences.",
+    "Developing": "Organization is hard to follow.",
+    "Beginning": "No clear organization."
+   },
+   "percent": 15.0,
+   "top_vs_next": [
+    "transitions",
+    "paragraph advances",
+    "argument"
+   ],
+   "full_credit_needs": [
+    "Logical structure with topic sentences and transitions",
+    "each paragraph advances the argument"
+   ],
+   "keywords": [
+    "advances",
+    "argument",
+    "logical",
+    "organization",
+    "paragraph",
+    "sentences",
+    "structure",
+    "topic",
+    "transitions"
+   ]
+  },
+  {
+   "name": "Style & Mechanics",
+   "points": 10.0,
+   "levels": {
+    "Exemplary": "Precise, varied sentences; virtually error-free.",
+    "Proficient": "Clear writing with minor errors.",
+    "Developing": "Frequent errors interfere with meaning.",
+    "Beginning": "Errors make the essay hard to read."
+   },
+   "percent": 10.0,
+   "top_vs_next": [
+    "precise varied sentences virtually error-free"
+   ],
+   "full_credit_needs": [
+    "Precise",
+    "varied sentences",
+    "virtually error-free"
+   ],
+   "keywords": [
+    "error-free",
+    "mechanics",
+    "precise",
+    "sentences",
+    "style",
+    "varied",
+    "virtually"
+   ]
+  },
+  {
+   "name": "MLA Format",
+   "points": 10.0,
+   "levels": {
+    "Exemplary": "Correct MLA 9 in-text citations and Works Cited; correct page format.",
+    "Proficient": "Minor MLA errors.",
+    "Developing": "Many MLA errors or missing Works Cited.",
+    "Beginning": "No citations."
+   },
+   "percent": 10.0,
+   "top_vs_next": [
+    "correct",
+    "in-text citations",
+    "works cited correct page format"
+   ],
+   "full_credit_needs": [
+    "Correct MLA 9 in-text citations and Works Cited",
+    "correct page format"
+   ],
+   "keywords": [
+    "citations",
+    "cited",
+    "correct",
+    "format",
+    "in-text",
+    "page",
+    "works"
+   ]
+  }
+ ],
+ "total": 100.0,
+ "points_missing_for": [],
+ "equal_weights": false,
+ "priority_order": [
+  "Evidence & Sources",
+  "Thesis & Position",
+  "Counterargument",
+  "Organization",
+  "Style & Mechanics",
+  "MLA Format"
+ ],
+ "top_two_share": 50.0,
+ "requirements": [
+  {
+   "kind": "word count",
+   "value": "1,200-1,500 words",
+   "text": "1,200-1,500 words"
+  },
+  {
+   "kind": "sources",
+   "value": "3 sources",
+   "text": "at least three scholarly sources"
+  },
+  {
+   "kind": "citation style",
+   "value": "MLA 9",
+   "text": "MLA 9"
+  },
+  {
+   "kind": "formatting",
+   "value": "double-spaced",
+   "text": "double-spaced"
+  },
+  {
+   "kind": "formatting",
+   "value": "12 pt Times New Roman",
+   "text": "12 pt Times New Roman"
+  },
+  {
+   "kind": "required part",
+   "value": "counterargument",
+   "text": "- Address at least one counterargument and respond to it"
+  },
+  {
+   "kind": "file type",
+   "value": "Submit as a .docx or PDF",
+   "text": "- Submit as a .docx or PDF."
+  },
+  {
+   "kind": "due",
+   "value": "Friday, March 6 at 11:59 PM on Canvas",
+   "text": "Due: Friday, March 6 at 11:59 PM on Canvas"
+  },
+  {
+   "kind": "rule",
+   "value": "Websites like Wikipedia don't count",
+   "text": "Websites like Wikipedia don't count"
+  }
+ ],
+ "in_prompt_not_rubric": [
+  {
+   "kind": "word count",
+   "value": "1,200-1,500 words",
+   "text": "1,200-1,500 words"
+  },
+  {
+   "kind": "formatting",
+   "value": "double-spaced",
+   "text": "double-spaced"
+  },
+  {
+   "kind": "formatting",
+   "value": "12 pt Times New Roman",
+   "text": "12 pt Times New Roman"
+  }
+ ],
+ "graded_not_in_prompt": [
+  {
+   "criterion": "Organization",
+   "points": 15.0
+  },
+  {
+   "criterion": "Style & Mechanics",
+   "points": 10.0
+  }
+ ],
+ "prompt_too_short_to_compare": false,
+ "outline": {
+  "mode": "essay",
+  "sections": [
+   {
+    "section": "Introduction",
+    "criteria": [
+     "Thesis & Position"
+    ],
+    "share": 0.12,
+    "words": 160
+   },
+   {
+    "section": "Evidence & Sources",
+    "criteria": [
+     "Evidence & Sources"
+    ],
+    "share": 0.52,
+    "words": 700
+   },
+   {
+    "section": "Counterargument",
+    "criteria": [
+     "Counterargument"
+    ],
+    "share": 0.26,
+    "words": 350
+   },
+   {
+    "section": "Conclusion",
+    "criteria": [],
+    "share": 0.1,
+    "words": 140
+   }
+  ],
+  "everywhere": [
+   "Organization",
+   "Style & Mechanics",
+   "MLA Format"
+  ],
+  "word_target": 1350
+ }
+}

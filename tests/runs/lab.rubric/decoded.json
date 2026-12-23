@@ -1,0 +1,337 @@
+{
+ "criteria": [
+  {
+   "name": "Abstract",
+   "points": 10.0,
+   "levels": {
+    "Full credit": "States the purpose, method, key numerical result with units, and main conclusion in 150 words or fewer."
+   },
+   "percent": 10.0,
+   "top_vs_next": [],
+   "full_credit_needs": [
+    "States the purpose",
+    "method",
+    "key numerical result with units",
+    "main conclusion in 150 words or fewer"
+   ],
+   "keywords": [
+    "abstract",
+    "conclusion",
+    "fewer",
+    "main",
+    "method",
+    "numerical",
+    "purpose",
+    "result",
+    "states",
+    "units",
+    "words"
+   ]
+  },
+  {
+   "name": "Introduction",
+   "points": 10.0,
+   "levels": {
+    "Full credit": "Explains the chemistry of acid-base titration and states the goal of the experiment."
+   },
+   "percent": 10.0,
+   "top_vs_next": [],
+   "full_credit_needs": [
+    "Explains the chemistry of acid-base titration",
+    "states the goal of the experiment"
+   ],
+   "keywords": [
+    "acid-base",
+    "chemistry",
+    "experiment",
+    "explains",
+    "goal",
+    "introduction",
+    "states",
+    "titration"
+   ]
+  },
+  {
+   "name": "Methods",
+   "points": 10.0,
+   "levels": {
+    "Full credit": "Written in past tense and passive voice; summarizes the procedure in your own words with enough detail to repeat it."
+   },
+   "percent": 10.0,
+   "top_vs_next": [],
+   "full_credit_needs": [
+    "Written in past tense",
+    "passive voice",
+    "summarizes the procedure in your own words with enough detail to repeat it"
+   ],
+   "keywords": [
+    "detail",
+    "enough",
+    "methods",
+    "passive",
+    "past",
+    "procedure",
+    "repeat",
+    "summarizes",
+    "tense",
+    "voice",
+    "words",
+    "written",
+    "your"
+   ]
+  },
+  {
+   "name": "Results",
+   "points": 25.0,
+   "levels": {
+    "Full credit": "Titration curve graph with labeled axes, units and a title; equivalence point marked; data table; sample calculation shown."
+   },
+   "percent": 25.0,
+   "top_vs_next": [],
+   "full_credit_needs": [
+    "Titration curve graph with labeled axes",
+    "units",
+    "a title",
+    "equivalence point marked",
+    "data table",
+    "sample calculation shown"
+   ],
+   "keywords": [
+    "axes",
+    "calculation",
+    "curve",
+    "data",
+    "equivalence",
+    "graph",
+    "labeled",
+    "marked",
+    "point",
+    "results",
+    "sample",
+    "shown",
+    "table",
+    "title",
+    "titration",
+    "units"
+   ]
+  },
+  {
+   "name": "Discussion",
+   "points": 30.0,
+   "levels": {
+    "Full credit": "Interprets the results, compares the calculated concentration to the accepted value with percent error, identifies at least two specific sources of error and how each would change the result."
+   },
+   "percent": 30.0,
+   "top_vs_next": [],
+   "full_credit_needs": [
+    "Interprets the results",
+    "compares the calculated concentration to the accepted value with percent error",
+    "identifies at least two specific sources of error",
+    "how each would change the result"
+   ],
+   "keywords": [
+    "accepted",
+    "calculated",
+    "change",
+    "compares",
+    "concentration",
+    "discussion",
+    "error",
+    "identifies",
+    "interprets",
+    "least",
+    "percent",
+    "result",
+    "results",
+    "sources",
+    "specific",
+    "value",
+    "would"
+   ]
+  },
+  {
+   "name": "References & APA",
+   "points": 10.0,
+   "levels": {
+    "Full credit": "At least two sources, correct APA 7 in-text citations and reference list."
+   },
+   "percent": 10.0,
+   "top_vs_next": [],
+   "full_credit_needs": [
+    "At least two sources",
+    "correct APA 7 in-text citations",
+    "reference list"
+   ],
+   "keywords": [
+    "citations",
+    "correct",
+    "in-text",
+    "least",
+    "list",
+    "reference",
+    "references",
+    "sources"
+   ]
+  },
+  {
+   "name": "Writing quality",
+   "points": 5.0,
+   "levels": {
+    "Full credit": "Clear scientific writing with few grammar errors."
+   },
+   "percent": 5.0,
+   "top_vs_next": [],
+   "full_credit_needs": [
+    "Clear scientific writing with few grammar errors"
+   ],
+   "keywords": [
+    "clear",
+    "errors",
+    "grammar",
+    "quality",
+    "scientific",
+    "writing"
+   ]
+  }
+ ],
+ "total": 100.0,
+ "points_missing_for": [],
+ "equal_weights": false,
+ "priority_order": [
+  "Discussion",
+  "Results",
+  "Abstract",
+  "Introduction",
+  "Methods",
+  "References & APA",
+  "Writing quality"
+ ],
+ "top_two_share": 55.0,
+ "requirements": [
+  {
+   "kind": "word count",
+   "value": "150 words max (abstract)",
+   "text": "150 words max"
+  },
+  {
+   "kind": "sources",
+   "value": "2 sources",
+   "text": "at least two sources"
+  },
+  {
+   "kind": "citation style",
+   "value": "APA 7",
+   "text": "APA 7"
+  },
+  {
+   "kind": "required part",
+   "value": "reference list",
+   "text": "Your report must include a title page, abstract (150 words max), introduction, methods, results with at least one graph of your titration curve, discussion, and a reference list"
+  },
+  {
+   "kind": "required part",
+   "value": "abstract",
+   "text": "Your report must include a title page, abstract (150 words max), introduction, methods, results with at least one graph of your titration curve, discussion, and a reference list"
+  },
+  {
+   "kind": "required part",
+   "value": "introduction",
+   "text": "Your report must include a title page, abstract (150 words max), introduction, methods, results with at least one graph of your titration curve, discussion, and a reference list"
+  },
+  {
+   "kind": "required part",
+   "value": "graph",
+   "text": "Your report must include a title page, abstract (150 words max), introduction, methods, results with at least one graph of your titration curve, discussion, and a reference list"
+  },
+  {
+   "kind": "required part",
+   "value": "title page",
+   "text": "Your report must include a title page, abstract (150 words max), introduction, methods, results with at least one graph of your titration curve, discussion, and a reference list"
+  },
+  {
+   "kind": "required part",
+   "value": "methods",
+   "text": "Your report must include a title page, abstract (150 words max), introduction, methods, results with at least one graph of your titration curve, discussion, and a reference list"
+  },
+  {
+   "kind": "required part",
+   "value": "results",
+   "text": "Your report must include a title page, abstract (150 words max), introduction, methods, results with at least one graph of your titration curve, discussion, and a reference list"
+  },
+  {
+   "kind": "required part",
+   "value": "discussion",
+   "text": "Your report must include a title page, abstract (150 words max), introduction, methods, results with at least one graph of your titration curve, discussion, and a reference list"
+  },
+  {
+   "kind": "file type",
+   "value": "Submit one PDF per lab group on Gradescope by the start of next week's lab",
+   "text": "Submit one PDF per lab group on Gradescope by the start of next week's lab."
+  },
+  {
+   "kind": "rule",
+   "value": "Do not copy the procedure word for word from the lab manual",
+   "text": "Do not copy the procedure word for word from the lab manual"
+  }
+ ],
+ "in_prompt_not_rubric": [],
+ "graded_not_in_prompt": [],
+ "prompt_too_short_to_compare": false,
+ "outline": {
+  "mode": "sections",
+  "sections": [
+   {
+    "section": "Abstract",
+    "criteria": [
+     "Abstract"
+    ],
+    "share": 0.105,
+    "words": null
+   },
+   {
+    "section": "Introduction",
+    "criteria": [
+     "Introduction"
+    ],
+    "share": 0.105,
+    "words": null
+   },
+   {
+    "section": "Methods",
+    "criteria": [
+     "Methods"
+    ],
+    "share": 0.105,
+    "words": null
+   },
+   {
+    "section": "Results",
+    "criteria": [
+     "Results"
+    ],
+    "share": 0.263,
+    "words": null
+   },
+   {
+    "section": "Discussion",
+    "criteria": [
+     "Discussion"
+    ],
+    "share": 0.316,
+    "words": null
+   },
+   {
+    "section": "References & APA",
+    "criteria": [
+     "References & APA"
+    ],
+    "share": 0.105,
+    "words": null
+   }
+  ],
+  "everywhere": [
+   "Writing quality"
+  ],
+  "word_target": null
+ }
+}

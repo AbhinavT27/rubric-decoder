@@ -1,0 +1,256 @@
+{
+ "criteria": [
+  {
+   "name": "Content",
+   "points": 4.0,
+   "levels": {
+    "Excellent": "Covers the topic in depth with accurate, specific facts and at least one surprising detail the class has not heard.",
+    "Good": "Covers the topic accurately with some specific facts.",
+    "Fair": "Covers the topic with few specific facts or some errors.",
+    "Needs work": "Content is thin or inaccurate."
+   },
+   "percent": 20.0,
+   "top_vs_next": [
+    "depth",
+    "accurate",
+    "least one surprising detail",
+    "class",
+    "heard"
+   ],
+   "full_credit_needs": [
+    "Covers the topic in depth with accurate",
+    "specific facts",
+    "at least one surprising detail the class has not heard"
+   ],
+   "keywords": [
+    "accurate",
+    "class",
+    "content",
+    "covers",
+    "depth",
+    "detail",
+    "facts",
+    "heard",
+    "least",
+    "specific",
+    "surprising",
+    "topic"
+   ]
+  },
+  {
+   "name": "Visuals",
+   "points": 4.0,
+   "levels": {
+    "Excellent": "Slides use images and short phrases, no slide has more than 20 words, and every visual supports a point.",
+    "Good": "Slides are mostly clear; a few are text-heavy.",
+    "Fair": "Slides are cluttered or hard to read.",
+    "Needs work": "Few or no visuals."
+   },
+   "percent": 20.0,
+   "top_vs_next": [
+    "images",
+    "short phrases",
+    "slide",
+    "words",
+    "visual supports point"
+   ],
+   "full_credit_needs": [
+    "Slides use images",
+    "short phrases",
+    "no slide has more than 20 words",
+    "every visual supports a point"
+   ],
+   "keywords": [
+    "images",
+    "phrases",
+    "point",
+    "short",
+    "slide",
+    "slides",
+    "supports",
+    "visual",
+    "visuals",
+    "words"
+   ]
+  },
+  {
+   "name": "Delivery",
+   "points": 4.0,
+   "levels": {
+    "Excellent": "Speaks to the audience with eye contact, uses notes only as reminders, and finishes within the time limit.",
+    "Good": "Mostly speaks to the audience; reads notes at times.",
+    "Fair": "Reads from slides most of the time.",
+    "Needs work": "Reads the whole presentation."
+   },
+   "percent": 20.0,
+   "top_vs_next": [
+    "eye contact",
+    "only",
+    "reminders",
+    "finishes within",
+    "time limit"
+   ],
+   "full_credit_needs": [
+    "Speaks to the audience with eye contact",
+    "uses notes only as reminders",
+    "finishes within the time limit"
+   ],
+   "keywords": [
+    "audience",
+    "contact",
+    "delivery",
+    "finishes",
+    "limit",
+    "notes",
+    "only",
+    "reminders",
+    "speaks",
+    "time",
+    "within"
+   ]
+  },
+  {
+   "name": "Teamwork",
+   "points": 4.0,
+   "levels": {
+    "Excellent": "Every member presents an equal share and transitions between speakers are smooth.",
+    "Good": "Every member presents; transitions are rough.",
+    "Fair": "One member does most of the talking.",
+    "Needs work": "Only one member presents."
+   },
+   "percent": 20.0,
+   "top_vs_next": [
+    "equal share",
+    "between speakers",
+    "smooth"
+   ],
+   "full_credit_needs": [
+    "Every member presents an equal share",
+    "transitions between speakers are smooth"
+   ],
+   "keywords": [
+    "between",
+    "equal",
+    "member",
+    "presents",
+    "share",
+    "smooth",
+    "speakers",
+    "teamwork",
+    "transitions"
+   ]
+  },
+  {
+   "name": "Q&A",
+   "points": 4.0,
+   "levels": {
+    "Excellent": "Answers questions accurately and confidently, and says \"I don't know\" honestly when needed.",
+    "Good": "Answers most questions accurately.",
+    "Fair": "Struggles to answer questions.",
+    "Needs work": "Cannot answer questions."
+   },
+   "percent": 20.0,
+   "top_vs_next": [
+    "confidently",
+    "says don't know honestly when needed"
+   ],
+   "full_credit_needs": [
+    "Answers questions accurately and confidently",
+    "says \"I don't know\" honestly when needed"
+   ],
+   "keywords": [
+    "accurately",
+    "answers",
+    "confidently",
+    "don't",
+    "honestly",
+    "know",
+    "needed",
+    "questions",
+    "says",
+    "when"
+   ]
+  }
+ ],
+ "total": 20.0,
+ "points_missing_for": [],
+ "equal_weights": true,
+ "priority_order": [
+  "Content",
+  "Visuals",
+  "Delivery",
+  "Teamwork",
+  "Q&A"
+ ],
+ "top_two_share": 40.0,
+ "requirements": [
+  {
+   "kind": "time limit",
+   "value": "8-10 minute",
+   "text": "8-10 minute"
+  },
+  {
+   "kind": "time limit",
+   "value": "2 minutes",
+   "text": "2 minutes"
+  },
+  {
+   "kind": "sources",
+   "value": "3 sources",
+   "text": "at least three sources"
+  }
+ ],
+ "in_prompt_not_rubric": [
+  {
+   "kind": "sources",
+   "value": "3 sources",
+   "text": "at least three sources"
+  }
+ ],
+ "graded_not_in_prompt": [],
+ "prompt_too_short_to_compare": false,
+ "outline": {
+  "mode": "presentation",
+  "sections": [
+   {
+    "section": "Opening hook and roadmap",
+    "criteria": [],
+    "share": 0.12,
+    "minutes": 1.0,
+    "words": null
+   },
+   {
+    "section": "Main points",
+    "criteria": [
+     "Content"
+    ],
+    "share": 0.76,
+    "minutes": 7.0,
+    "words": null
+   },
+   {
+    "section": "Wrap-up and sources slide",
+    "criteria": [],
+    "share": 0.12,
+    "minutes": 1.0,
+    "words": null
+   },
+   {
+    "section": "Q&A prep (after the talk)",
+    "criteria": [
+     "Q&A"
+    ],
+    "share": 0,
+    "minutes": null,
+    "words": null
+   }
+  ],
+  "everywhere": [
+   "Visuals",
+   "Delivery",
+   "Teamwork"
+  ],
+  "word_target": null,
+  "minutes_target": 9.0
+ }
+}

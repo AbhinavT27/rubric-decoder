@@ -1,0 +1,7 @@
+Abstract (10 pts): States the purpose, method, key numerical result with units, and main conclusion in 150 words or fewer.
+Introduction (10 pts): Explains the chemistry of acid-base titration and states the goal of the experiment.
+Methods (10 pts): Written in past tense and passive voice; summarizes the procedure in your own words with enough detail to repeat it.
+Results (25 pts): Titration curve graph with labeled axes, units and a title; equivalence point marked; data table; sample calculation shown.
+Discussion (30 pts): Interprets the results, compares the calculated concentration to the accepted value with percent error, identifies at least two specific sources of error and how each would change the result.
+References & APA (10 pts): At least two sources, correct APA 7 in-text citations and reference list.
+Writing quality (5 pts): Clear scientific writing with few grammar errors.
